@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<meta name="robots" content="noindex, nofollow"/>
+<title>Board Cycle Roadmap – Timothy Castillon | GCF Operations Consultant Application</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+<style>
+:root{--ink:#0b1420;--fog:#f4f2ee;--white:#fff;--sage:#002147;--sage-lt:#e9edf3;--gold:#ab7d2c;--gold-lt:#e2c68c;--muted:#656b76;--border:#e1ddd4;--green:#2f6f5a;--red:#a8402f;--radius:8px;--nav-h:64px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px;-webkit-text-size-adjust:100%}
+body{background:var(--fog);color:var(--ink);font-family:'Inter',sans-serif;line-height:1.65;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 5vw;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-logo{display:inline-flex;align-items:center;gap:.75rem;font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sage);white-space:nowrap}
+.nav-mark{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;background:var(--sage);color:#fff;border-radius:9px;box-shadow:0 3px 0 var(--gold);font-family:'DM Serif Display',serif;font-size:1.15rem;margin-bottom:3px}
+.nav-links{display:flex;gap:clamp(.9rem,1.4vw,1.7rem);list-style:none;margin:0 auto;padding:0 1.5rem}
+.nav-links a{font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.nav-links a:hover{color:var(--sage)}
+.nav-cta{white-space:nowrap;font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;padding:.45rem 1.1rem;border:1px solid var(--sage);border-radius:var(--radius);color:var(--sage)}
+.nav-cta:hover{background:var(--sage);color:#fff}
+@media(max-width:760px){.nav-links{display:none}.nav-logo span:last-child{display:none}}
+.hero{padding:calc(var(--nav-h) + 2.2rem) 5vw 2rem;background:var(--sage);color:#fff}
+.hero-eyebrow,.eyebrow{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.hero-eyebrow{margin-bottom:.8rem}
+.hero-name{font-family:'DM Serif Display',serif;font-size:clamp(1.8rem,4vw,3rem);line-height:1.12;margin-bottom:.7rem;font-weight:400}
+.hero-name em{font-style:italic;color:var(--gold)}
+.hero-lead{color:rgba(255,255,255,.78);max-width:64ch;font-size:.98rem;line-height:1.65}
+.notice{margin-top:1.1rem;border-left:3px solid var(--gold);padding:.1rem 0 .1rem .9rem;font-size:.82rem;color:rgba(255,255,255,.88);max-width:78ch}
+.notice strong{color:var(--gold-lt);font-weight:600}
+section{padding:2.8rem 5vw}
+.wrap{max-width:1200px;margin:0 auto}
+.alt{background:var(--sage-lt)}
+.eyebrow{color:var(--sage);margin-bottom:.5rem}
+h2.t{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:.6rem}
+.sub{color:var(--muted);max-width:66ch;margin-bottom:1.4rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1rem}
+.card{background:#fff;border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:var(--radius);padding:1.2rem 1.3rem;min-width:0}
+.card.has-media{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.media{aspect-ratio:16/6.5;background:linear-gradient(135deg,var(--sage),#0b3a6b);display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;font-family:'DM Serif Display',serif;font-size:1.1rem;color:var(--gold-lt)}
+.body{padding:.9rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{font-family:'Space Mono',monospace;font-size:.62rem;text-transform:uppercase;color:var(--gold);letter-spacing:.08em}
+.title{font-family:'DM Serif Display',serif;font-size:1.12rem;font-weight:400;line-height:1.25}
+.desc{font-size:.83rem;color:var(--muted);line-height:1.5;flex:1}
+.shows{font-size:.76rem;color:var(--sage);background:var(--sage-lt);padding:.4rem .6rem;border-radius:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:.5rem .9rem;background:var(--sage);color:#fff;border-radius:var(--radius);font-size:.82rem;font-weight:500}
+.btn:hover{background:var(--gold)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin-bottom:1.2rem}
+.kpi{background:#fff;border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:var(--radius);padding:.9rem 1rem}
+.kpi b{display:block;font-family:'DM Serif Display',serif;font-weight:400;font-size:2rem;line-height:1.1;color:var(--sage)}
+.kpi span{font-size:.74rem;color:var(--muted);line-height:1.3;display:block;margin-top:.2rem}
+.ctls{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem;align-items:center}
+select,.chip{font:inherit;font-size:.8rem;padding:.45rem .7rem;border:1px solid var(--border);border-radius:var(--radius);background:#fff;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--sage);color:#fff;border-color:var(--sage)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.2rem}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.br{display:grid;grid-template-columns:minmax(110px,175px) 1fr 42px;gap:.6rem;align-items:center;font-size:.8rem;padding:.2rem .3rem;border-radius:6px;width:100%;background:none;border:0;text-align:left;font-family:inherit;color:inherit;cursor:pointer}
+.br:hover,.br.on{background:var(--sage-lt)}
+.tr{background:var(--sage-lt);height:12px;border-radius:6px;overflow:hidden;display:flex}
+.br:hover .tr,.br.on .tr{background:#fff}
+.fl{height:100%;background:var(--sage);transition:width .4s}
+.card h3{font-family:'DM Serif Display',serif;font-weight:400;font-size:1.15rem;margin-bottom:.6rem}
+.note{font-size:.74rem;color:var(--muted);margin-top:.6rem}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius)}
+table{border-collapse:collapse;width:100%;font-size:.8rem;min-width:760px}
+th{font-family:'Space Mono',monospace;font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;text-align:left;background:var(--sage);color:#fff;padding:.6rem .7rem;font-weight:400}
+td{padding:.6rem .7rem;border-top:1px solid var(--border);vertical-align:top}
+td small{display:block;color:var(--muted);font-size:.74rem}
+.bd{display:inline-block;padding:.12rem .5rem;border-radius:20px;font-size:.7rem;white-space:nowrap}
+.bd.e{background:#e3f0ea;color:var(--green)}.bd.c{background:#f3ead8;color:#8a5f14}.bd.n{background:#f6e2dd;color:var(--red)}
+.hist{display:flex;gap:.5rem;align-items:flex-end;height:90px;margin-top:.5rem}
+.hist div{flex:1;text-align:center;font-size:.7rem;color:var(--muted)}
+.hist i{display:block;background:var(--gold);border-radius:4px 4px 0 0;min-height:2px;margin-bottom:.2rem}
+.callout{background:var(--sage);color:#fff;border-left:5px solid var(--gold);border-radius:var(--radius);padding:1.2rem 1.4rem;margin-bottom:1.2rem}
+.callout .eyebrow{color:var(--gold-lt)}
+.callout p{font-size:.92rem;color:rgba(255,255,255,.9)}
+.one{background:#fff;border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:var(--radius);padding:1rem 1.2rem;margin-bottom:1rem}
+.big{font-family:'DM Serif Display',serif;font-size:2.6rem;line-height:1.1;color:var(--sage);margin:.3rem 0}
+.sb{display:flex;height:12px;border-radius:6px;overflow:hidden;margin:.7rem 0 .4rem;gap:2px}.sb i{display:block;height:100%}
+.lg{font-size:.76rem;color:var(--muted)}.lg b{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:.3rem}
+.qk{font-family:'Space Mono',monospace;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.qt{font-weight:600;color:var(--sage);font-size:1.05rem}
+.ros{width:100%;height:auto;display:block}.ros g.d{transition:transform .8s ease,opacity .3s;cursor:pointer}
+.ros text{font-family:'Space Mono',monospace;fill:#656b76;font-size:11px;text-anchor:middle;transition:opacity .4s}
+.stp{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+html,body{-webkit-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,select,textarea{-webkit-user-select:text;user-select:text}
+img,svg{-webkit-user-drag:none}
+.src{background:#fff;border-top:1px solid var(--border);padding:2.4rem 5vw}
+.src ol{margin:.8rem 0 0 1.2rem;display:grid;gap:.7rem;font-size:.84rem;color:#3b434d}
+.src li::marker{font-family:'Space Mono',monospace;font-size:.72rem;color:var(--gold)}
+.src li a{color:var(--sage);font-weight:500;text-decoration:underline;text-decoration-color:var(--gold-lt);text-underline-offset:3px}
+.src li a:hover{text-decoration-color:var(--gold)}
+.src li small{display:block;color:var(--muted);font-size:.76rem}
+.disc{background:var(--sage);color:#fff;border-left:5px solid var(--gold);padding:1.2rem 1.4rem;margin-top:1.4rem;font-size:.86rem}
+.disc .eyebrow{color:var(--gold-lt);margin-bottom:.4rem}.disc p+p{margin-top:.5rem;color:rgba(255,255,255,.72);font-size:.8rem}
+@media print{body *{display:none!important}body::before{content:'Printing is disabled for this sample.';display:block;padding:2rem;font:16px sans-serif}}
+.nd{cursor:pointer}.nd rect,.nd path{transition:stroke-width .2s}.nd:hover rect,.nd:hover path,.nd.on rect,.nd.on path{stroke-width:3.5}
+details.faq{background:#fff;border:1px solid var(--border);border-radius:8px;padding:.7rem 1rem;margin-bottom:.5rem}details.faq summary{cursor:pointer;font-weight:600;color:var(--sage)}details.faq p{margin-top:.5rem;font-size:.88rem;color:#3b434d}
+.prog{height:10px;background:var(--sage-lt);border-radius:6px;overflow:hidden}.prog i{display:block;height:100%;background:var(--gold);transition:width .3s}
+input[type=range]{accent-color:#002147;width:100%}.sl{display:grid;grid-template-columns:1fr 70px;gap:.2rem .6rem;font-size:.82rem;margin-bottom:.7rem}.sl label{grid-column:1/3}
+.tl{display:flex;gap:.3rem;align-items:center;font-size:.72rem;color:var(--muted);flex-wrap:wrap;margin-top:.6rem}.tl i{width:11px;height:11px;border-radius:50%;background:var(--sage);display:inline-block}.tl i.o{background:var(--gold)}.tl s{width:22px;height:2px;background:var(--border);text-decoration:none;display:inline-block}
+.dt td{background:#f9f7f2}.dg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem}.dg b{font-size:.7rem;font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--gold);display:block}
+footer{background:var(--sage);color:rgba(255,255,255,.45);text-align:center;padding:2rem 5vw;font-size:.8rem}
+footer span{color:var(--gold)}
+</style></head><body>
+<nav><a class="nav-logo" href="../index.html"><span class="nav-mark">TC</span><span>Timothy Castillon</span></a>
+<ul class="nav-links"><li><a href="gcf-sample-work.html#interactive">Data &amp; Policy Analytics</a></li><li><a href="gcf-sample-work.html#operations">iTAP &amp; OPC Operations</a></li></ul>
+<a class="nav-cta" href="gcf-sample-work.html">← Sample Work</a></nav>
+<header class="hero"><p class="hero-eyebrow">Output 04 · iTAP Coordination &amp; Governance</p><h1 class="hero-name">Board Cycle &amp; iTAP <em>Operations Roadmap</em></h1><p class="hero-lead">End-to-end operational timeline for technical assessment windows, post-Board policy briefings and “Meet iTAP” engagements.</p>
+<div class="notice" role="note"><strong>Sample for a job application.</strong> Prepared for the Operations Consultant role (Office of the Chief Investment Officer / iTAP Secretariat). Independent mock work using synthetic data, not official GCF material.</div></header>
+<section><div class="wrap"><p class="eyebrow">Output 04 · iTAP coordination &amp; governance</p><h2 class="t">Board Cycle &amp; iTAP Operations Roadmap</h2>
+<p class="sub">A mock Board cycle from T-12 weeks to T+2 weeks. Move the slider to see where the cycle stands, pick a role to see who does what, and click any bar for its detail.</p>
+<div class="kpis" id="kp"></div>
+<div class="ctls"><label class="lg" style="display:flex;gap:.6rem;align-items:center;flex:1;min-width:260px">Where are we in the cycle? <input type="range" id="nw" min="-12" max="2" step="1" value="-6" style="flex:1"> <b id="nl" style="width:auto;height:auto;background:none;margin:0;color:#002147;min-width:70px"></b></label><button class="chip" id="jb">Jump to Board week</button></div>
+<div class="ctls"><span class="lg">Show me what this role does:</span><span id="rc" style="display:contents"></span></div>
+<div class="tw" style="padding:.8rem"><div id="gt" style="min-width:820px"></div></div>
+<div class="two" style="margin-top:1rem"><div class="callout" id="dt" style="margin:0"></div><div class="card" id="nn"></div></div>
+<div class="two"><div class="card"><h3>Plan a “Meet iTAP” session</h3><p class="note" style="margin:0 0 .6rem">Switch agenda blocks on or off. The structure follows a past public Meet iTAP webinar (see sources on the Sample Work page).</p><div id="pl"></div></div>
+<div class="card"><h3>Post-Board policy briefing pack (T+2 weeks)</h3><ul style="margin:.3rem 0 0 1.1rem;font-size:.86rem;display:grid;gap:.4rem"><li><b>What the Board decided:</b> a short list of approved policies and decisions that touch iTAP’s work.</li><li><b>What it means for assessments:</b> any change to criteria wording, thresholds or documentation.</li><li><b>What iTAP needs to do:</b> actions, owners and dates before the next assessment window.</li><li><b>Where to find the source:</b> links to the Board decisions and policy texts.</li></ul></div></div>
+<details class="card" id="ck" open style="margin-top:1rem"><summary style="cursor:pointer;font-family:'DM Serif Display',serif;font-size:1.15rem">Operational readiness checklist <span id="pg" class="bd c"></span></summary><div class="prog" style="margin:.8rem 0"><i id="pb" style="width:0"></i></div><div id="cl"></div></details></div></section>
+<section class="src"><div class="wrap"><div class="disc" role="note"><p class="eyebrow">Disclaimer</p><p>Prepared for the Operations Consultant role (Office of the Chief Investment Officer / iTAP Secretariat). Independent mock work using synthetic data, not official GCF material.</p><p>The Green Climate Fund has not reviewed, endorsed or contributed to this sample. Names of entities, proposals and numbers are fictional; any resemblance to real funding proposals is coincidental.</p></div><p class="note">Public sources for all four samples are listed once, on the <a href="gcf-sample-work.html#sources" style="text-decoration:underline">Sample Work page</a>.</p></div></section>
+<footer><p>© 2026 <span>Timothy Earl Mateo Castillon</span>. Synthetic data for illustration only.</p></footer>
+<script>(function(){var m='This sample is protected: copying and saving are disabled.';
+function toast(){var t=document.getElementById('gtoast');if(!t){t=document.createElement('div');t.id='gtoast';t.setAttribute('role','status');t.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:99999;background:#002147;color:#fff;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:10px 16px;border-radius:8px;border-bottom:3px solid #ab7d2c;transition:opacity .3s';document.body.appendChild(t)}t.textContent=m;t.style.opacity='1';clearTimeout(t._h);t._h=setTimeout(function(){t.style.opacity='0'},2200)}
+var ok=function(e){return e.target&&e.target.closest&&e.target.closest('input,select,textarea')};
+['copy','cut'].forEach(function(n){document.addEventListener(n,function(e){e.preventDefault();if(e.clipboardData)e.clipboardData.setData('text/plain',m);toast()})});
+['contextmenu','dragstart','selectstart'].forEach(function(n){document.addEventListener(n,function(e){if(ok(e))return;e.preventDefault();if(n=='contextmenu')toast()})});
+document.addEventListener('keydown',function(e){var k=(e.key||'').toLowerCase(),c=e.ctrlKey||e.metaKey;
+if(ok(e)&&!(c&&(k=='s'||k=='p'||k=='u')))return;
+if(e.key=='F12'||(c&&e.shiftKey&&'ijc'.indexOf(k)>-1)||(e.metaKey&&e.altKey&&'ijcu'.indexOf(k)>-1)||(c&&'cxasup'.indexOf(k)>-1&&k.length==1)){e.preventDefault();toast()}});
+document.addEventListener('keyup',function(e){if(e.key=='PrintScreen'){try{navigator.clipboard.writeText(m)}catch(x){}toast()}});
+window.addEventListener('beforeprint',toast)})();</script><script>
+const L=['Assessment','Documents','Engagement','Briefings & admin'];
+const RL=[['chair','iTAP Chair'],['mem','iTAP members'],['con','Consultant'],['ops','Investment Ops Manager'],['sec','Secretariat'],['opc','OPC / Board']];
+const M=[
+[0,-12,-11,'Proposal intake & reviewer assignment','Proposals are logged in the iTAP database, completeness is checked and reviewers are assigned.','Updated database; reviewer allocation sheet',{chair:'A',mem:'I',con:'R',ops:'C',sec:'C',opc:'–'}],
+[0,-10,-7,'Reviewer assessments & AE clarifications','Individual assessments against the six criteria, with consolidated queries sent to AEs.','Draft assessments; consolidated query list',{chair:'A',mem:'R',con:'R',ops:'I',sec:'C',opc:'–'}],
+[0,-6,-6,'iTAP technical assessment session','iTAP members agree their recommendations. The Secretariat records the outcomes.','Agreed recommendations; session record',{chair:'A',mem:'R',con:'R',ops:'C',sec:'C',opc:'–'}],
+[1,-5,-4,'Draft iTAP Board documents','Draft assessment reports and the summary document, with internal review.','Draft assessment reports and summary',{chair:'A',mem:'R',con:'R',ops:'C',sec:'C',opc:'–'}],
+[1,-3,-3,'Editorial finalization','A single editorial pass, a consistency check and sign-off by the iTAP Chair.','Final documents ready for posting',{chair:'A',mem:'C',con:'R',ops:'C',sec:'I',opc:'–'}],
+[1,-2,-2,'Documents posted to the Board','Board documents are posted by the deadline, with confidential-handling checks.','Posted documents; confidentiality check log',{chair:'I',mem:'I',con:'R',ops:'A',sec:'R',opc:'I'}],
+[2,-2,-1,'Pre-Board queries from Board and OPC','Responses are coordinated with the Secretariat and logged in the query matrix.','Updated query matrix; issued responses',{chair:'C',mem:'C',con:'R',ops:'A',sec:'R',opc:'I'}],
+[2,0,0,'Board week: “Meet iTAP” side event','An open session for Board members and observers, with logistics and briefing notes prepared.','Session delivered; notes and follow-ups',{chair:'A',mem:'R',con:'R',ops:'C',sec:'C',opc:'I'}],
+[3,-12,-10,'iTAP member logistics & travel','Travel, contracts and consultant procurement are arranged for iTAP members.','Travel and procurement tracker',{chair:'I',mem:'I',con:'R',ops:'A',sec:'C',opc:'–'}],
+[3,2,2,'Post-Board policy briefing for iTAP members','A briefing on Board-approved policies and decisions that affect assessments.','Briefing note on Board-approved policies',{chair:'A',mem:'I',con:'R',ops:'C',sec:'R',opc:'–'}]];
+const $=i=>document.getElementById(i),col=w=>w+13,wl=w=>w==0?'Board week':w>0?'T+'+w:'T'+w;
+let nw=-6,rl='',sel=7;
+const KR=[['Onboarding & contract',['Contract and security briefing completed','Access to the iTAP database and shared drive granted','Intro meetings with the iTAP Chair and OCIO held']],['Confidential document handling',['Confidentiality undertaking signed','Documents shared only through the approved platform','Draft versions labelled and archived after each cycle']],['Logistics tracking',['Meeting rooms and interpretation booked','Travel and visas tracked for iTAP members','“Meet iTAP” invitations and briefing pack issued']]];
+const BL=[['Welcome & moderation',5,1],['Introduction to iTAP',10,1],['Thematic presentation',40,1],['Q&A with Board members and observers',30,1],['Closing remarks',5,1],['Open floor: AE experience',15,0],['Short break',10,0]];
+$('rc').innerHTML=[['','All roles'],...RL].map(r=>'<button class="chip" data-rl="'+r[0]+'">'+r[1]+'</button>').join('');
+document.querySelectorAll('[data-rl]').forEach(b=>b.onclick=()=>{rl=b.dataset.rl;gantt()});
+$('nw').oninput=e=>{nw=+e.target.value;gantt()};$('jb').onclick=()=>{nw=0;$('nw').value=0;gantt()};
+function gantt(){
+ document.querySelectorAll('[data-rl]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.rl==rl));
+ $('nl').textContent=wl(nw);
+ const hd='<div style="display:grid;grid-template-columns:150px repeat(15,1fr);gap:2px;font-size:.66rem;font-family:\'Space Mono\',monospace;color:#656b76"><span></span>'+Array.from({length:15},(x,i)=>i-12).map(w=>'<span style="text-align:center;border-radius:4px;'+(w==nw?'background:#e2c68c;color:#0b1420;font-weight:700':'')+'">'+(w==0?'Board':w>0?'T+'+w:'T'+w)+'</span>').join('')+'</div>';
+ $('gt').innerHTML=hd+L.map((l,i)=>'<div style="display:grid;grid-template-columns:150px repeat(15,1fr);gap:4px 2px;border-top:1px solid #e1ddd4;padding:.4rem 0;align-items:center"><b style="font-size:.76rem">'+l+'</b>'+M.map((m,j)=>{if(m[0]!=i)return'';const rr=rl?m[6][rl]:'',dim=rl&&rr=='–',act=m[1]<=nw&&nw<=m[2],done=m[2]<nw;
+  return '<button data-m="'+j+'" style="grid-column:'+(col(m[1])+1)+'/'+(col(m[2])+2)+';grid-row:'+(1+M.filter((x,k)=>x[0]==i&&k<j).length)+';background:'+(j==7?'#ab7d2c':'#002147')+';color:#fff;border:0;border-radius:6px;padding:.3rem .4rem;font-family:Inter;font-size:.68rem;text-align:left;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:'+(dim?.2:done?.55:1)+';box-shadow:'+(act?'0 0 0 2px #e2c68c':'none')+'">'+(done?'✓ ':'')+m[3]+(rl&&rr&&rr!='–'?' ['+rr+']':'')+'</button>'}).join('')+'</div>').join('');
+ document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{sel=+b.dataset.m;show()});
+ const ac=M.filter(m=>m[1]<=nw&&nw<=m[2]),nx=M.filter(m=>m[1]>nw).sort((a,b)=>a[1]-b[1]).slice(0,2),dn=M.filter(m=>m[2]<nw).length;
+ $('nn').innerHTML='<span class="qk">Status at '+wl(nw)+'</span><h3 style="margin:.2rem 0 .5rem">What is happening now</h3><p style="font-size:.86rem"><b>Active:</b> '+(ac.length?ac.map(m=>m[3]).join('; '):'nothing scheduled this week')+'</p><p style="font-size:.86rem;margin-top:.4rem"><b>Up next:</b> '+(nx.length?nx.map(m=>m[3]+' ('+wl(m[1])+')').join('; '):'cycle complete')+'</p><p style="font-size:.86rem;margin-top:.4rem"><b>Completed:</b> '+dn+' of '+M.length+' milestones</p>';
+ kpis();show();
+}
+function show(){const m=M[sel];$('dt').innerHTML='<p class="eyebrow">'+wl(m[1])+(m[2]!=m[1]?' → '+wl(m[2]):'')+' · '+L[m[0]]+'</p><p><b>'+m[3]+'.</b> '+m[4]+'</p><p style="margin-top:.5rem"><b>Deliverable:</b> '+m[5]+'</p><p style="margin-top:.6rem;font-size:.8rem"><b>Who does what:</b> '+RL.map(r=>'<span style="margin-right:.7rem;'+(r[0]==rl?'color:#e2c68c;font-weight:700':'')+'">'+r[1]+' '+m[6][r[0]]+'</span>').join('')+'</p><p style="font-size:.72rem;color:rgba(255,255,255,.65);margin-top:.3rem">R = does the work · A = accountable · C = consulted · I = informed</p>'}
+function kpis(){const c=[...document.querySelectorAll('.c')],d=c.filter(x=>x.checked).length;
+ $('kp').innerHTML=[[15,'weeks in the mock cycle'],[M.length,'milestones across 4 workstreams'],[wl(nw),'current point in the cycle'],[c.length?Math.round(d/c.length*100)+'%':'–','operational readiness']].map(k=>'<div class="kpi"><b>'+k[0]+'</b><span>'+k[1]+'</span></div>').join('')}
+function plan(){const on=BL.filter(b=>b[2]),tot=on.reduce((s,b)=>s+b[1],0);
+ $('pl').innerHTML='<div class="ctls">'+BL.map((b,i)=>'<button class="chip" data-b="'+i+'" aria-pressed="'+!!b[2]+'">'+b[0]+' · '+b[1]+' min</button>').join('')+'</div><div style="display:flex;height:24px;border-radius:6px;overflow:hidden;gap:2px">'+on.map((b,i)=>'<span title="'+b[0]+'" style="flex:'+b[1]+';background:'+['#002147','#ab7d2c','#4a8a92','#7a8696','#2f6f5a','#a8402f','#656b76'][BL.indexOf(b)]+'"></span>').join('')+'</div><p style="margin-top:.5rem"><b>Total: '+tot+' minutes</b> ('+(tot/60).toFixed(1)+' hours)</p><p class="note">Preparation: confirm the topic with the iTAP Chair (T-4), send invitations and book rooms and interpretation (T-3), then run a rehearsal and issue the briefing pack (T-1).</p>';
+ document.querySelectorAll('[data-b]').forEach(b=>b.onclick=()=>{BL[+b.dataset.b][2]^=1;plan()})}
+$('cl').innerHTML=KR.map((k,i)=>'<h3 style="font-size:.95rem;margin:.6rem 0 .3rem">'+k[0]+'</h3>'+k[1].map((x,j)=>'<label style="display:flex;gap:.6rem;font-size:.85rem;padding:.2rem 0"><input type="checkbox" class="c" '+(i==0&&j<2?'checked':'')+'> '+x+'</label>').join('')).join('');
+function pg(){const c=[...document.querySelectorAll('.c')],d=c.filter(x=>x.checked).length;$('pg').textContent=d+' of '+c.length+' done';$('pb').style.width=d/c.length*100+'%';kpis()}
+document.querySelectorAll('.c').forEach(x=>x.onchange=pg);
+gantt();plan();pg();
+</script></body></html>
