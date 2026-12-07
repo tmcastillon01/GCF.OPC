@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<meta name="robots" content="noindex, nofollow"/>
+<title>OPC Policy Brief – Timothy Castillon | GCF Operations Consultant Application</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+<style>
+:root{--ink:#0b1420;--fog:#f4f2ee;--white:#fff;--sage:#002147;--sage-lt:#e9edf3;--gold:#ab7d2c;--gold-lt:#e2c68c;--muted:#656b76;--border:#e1ddd4;--green:#2f6f5a;--red:#a8402f;--radius:8px;--nav-h:64px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px;-webkit-text-size-adjust:100%}
+body{background:var(--fog);color:var(--ink);font-family:'Inter',sans-serif;line-height:1.65;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 5vw;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-logo{display:inline-flex;align-items:center;gap:.75rem;font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sage);white-space:nowrap}
+.nav-mark{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;background:var(--sage);color:#fff;border-radius:9px;box-shadow:0 3px 0 var(--gold);font-family:'DM Serif Display',serif;font-size:1.15rem;margin-bottom:3px}
+.nav-links{display:flex;gap:clamp(.9rem,1.4vw,1.7rem);list-style:none;margin:0 auto;padding:0 1.5rem}
+.nav-links a{font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.nav-links a:hover{color:var(--sage)}
+.nav-cta{white-space:nowrap;font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;padding:.45rem 1.1rem;border:1px solid var(--sage);border-radius:var(--radius);color:var(--sage)}
+.nav-cta:hover{background:var(--sage);color:#fff}
+@media(max-width:760px){.nav-links{display:none}.nav-logo span:last-child{display:none}}
+.hero{padding:calc(var(--nav-h) + 2.2rem) 5vw 2rem;background:var(--sage);color:#fff}
+.hero-eyebrow,.eyebrow{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.hero-eyebrow{margin-bottom:.8rem}
+.hero-name{font-family:'DM Serif Display',serif;font-size:clamp(1.8rem,4vw,3rem);line-height:1.12;margin-bottom:.7rem;font-weight:400}
+.hero-name em{font-style:italic;color:var(--gold)}
+.hero-lead{color:rgba(255,255,255,.78);max-width:64ch;font-size:.98rem;line-height:1.65}
+.notice{margin-top:1.1rem;border-left:3px solid var(--gold);padding:.1rem 0 .1rem .9rem;font-size:.82rem;color:rgba(255,255,255,.88);max-width:78ch}
+.notice strong{color:var(--gold-lt);font-weight:600}
+section{padding:2.8rem 5vw}
+.wrap{max-width:1200px;margin:0 auto}
+.alt{background:var(--sage-lt)}
+.eyebrow{color:var(--sage);margin-bottom:.5rem}
+h2.t{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:.6rem}
+.sub{color:var(--muted);max-width:66ch;margin-bottom:1.4rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1rem}
+.card{background:#fff;border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:var(--radius);padding:1.2rem 1.3rem;min-width:0}
+.card.has-media{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.media{aspect-ratio:16/6.5;background:linear-gradient(135deg,var(--sage),#0b3a6b);display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;font-family:'DM Serif Display',serif;font-size:1.1rem;color:var(--gold-lt)}
+.body{padding:.9rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{font-family:'Space Mono',monospace;font-size:.62rem;text-transform:uppercase;color:var(--gold);letter-spacing:.08em}
+.title{font-family:'DM Serif Display',serif;font-size:1.12rem;font-weight:400;line-height:1.25}
+.desc{font-size:.83rem;color:var(--muted);line-height:1.5;flex:1}
+.shows{font-size:.76rem;color:var(--sage);background:var(--sage-lt);padding:.4rem .6rem;border-radius:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:.5rem .9rem;background:var(--sage);color:#fff;border-radius:var(--radius);font-size:.82rem;font-weight:500}
+.btn:hover{background:var(--gold)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin-bottom:1.2rem}
+.kpi{background:#fff;border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:var(--radius);padding:.9rem 1rem}
+.kpi b{display:block;font-family:'DM Serif Display',serif;font-weight:400;font-size:2rem;line-height:1.1;color:var(--sage)}
+.kpi span{font-size:.74rem;color:var(--muted);line-height:1.3;display:block;margin-top:.2rem}
+.ctls{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem;align-items:center}
+select,.chip{font:inherit;font-size:.8rem;padding:.45rem .7rem;border:1px solid var(--border);border-radius:var(--radius);background:#fff;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--sage);color:#fff;border-color:var(--sage)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.2rem}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.br{display:grid;grid-template-columns:minmax(110px,175px) 1fr 42px;gap:.6rem;align-items:center;font-size:.8rem;padding:.2rem .3rem;border-radius:6px;width:100%;background:none;border:0;text-align:left;font-family:inherit;color:inherit;cursor:pointer}
+.br:hover,.br.on{background:var(--sage-lt)}
+.tr{background:var(--sage-lt);height:12px;border-radius:6px;overflow:hidden;display:flex}
+.br:hover .tr,.br.on .tr{background:#fff}
+.fl{height:100%;background:var(--sage);transition:width .4s}
+.card h3{font-family:'DM Serif Display',serif;font-weight:400;font-size:1.15rem;margin-bottom:.6rem}
+.note{font-size:.74rem;color:var(--muted);margin-top:.6rem}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius)}
+table{border-collapse:collapse;width:100%;font-size:.8rem;min-width:760px}
+th{font-family:'Space Mono',monospace;font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;text-align:left;background:var(--sage);color:#fff;padding:.6rem .7rem;font-weight:400}
+td{padding:.6rem .7rem;border-top:1px solid var(--border);vertical-align:top}
+td small{display:block;color:var(--muted);font-size:.74rem}
+.bd{display:inline-block;padding:.12rem .5rem;border-radius:20px;font-size:.7rem;white-space:nowrap}
+.bd.e{background:#e3f0ea;color:var(--green)}.bd.c{background:#f3ead8;color:#8a5f14}.bd.n{background:#f6e2dd;color:var(--red)}
+.hist{display:flex;gap:.5rem;align-items:flex-end;height:90px;margin-top:.5rem}
+.hist div{flex:1;text-align:center;font-size:.7rem;color:var(--muted)}
+.hist i{display:block;background:var(--gold);border-radius:4px 4px 0 0;min-height:2px;margin-bottom:.2rem}
+.callout{background:var(--sage);color:#fff;border-left:5px solid var(--gold);border-radius:var(--radius);padding:1.2rem 1.4rem;margin-bottom:1.2rem}
+.callout .eyebrow{color:var(--gold-lt)}
+.callout p{font-size:.92rem;color:rgba(255,255,255,.9)}
+.one{background:#fff;border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:var(--radius);padding:1rem 1.2rem;margin-bottom:1rem}
+.big{font-family:'DM Serif Display',serif;font-size:2.6rem;line-height:1.1;color:var(--sage);margin:.3rem 0}
+.sb{display:flex;height:12px;border-radius:6px;overflow:hidden;margin:.7rem 0 .4rem;gap:2px}.sb i{display:block;height:100%}
+.lg{font-size:.76rem;color:var(--muted)}.lg b{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:.3rem}
+.qk{font-family:'Space Mono',monospace;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.qt{font-weight:600;color:var(--sage);font-size:1.05rem}
+.ros{width:100%;height:auto;display:block}.ros g.d{transition:transform .8s ease,opacity .3s;cursor:pointer}
+.ros text{font-family:'Space Mono',monospace;fill:#656b76;font-size:11px;text-anchor:middle;transition:opacity .4s}
+.stp{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+html,body{-webkit-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,select,textarea{-webkit-user-select:text;user-select:text}
+img,svg{-webkit-user-drag:none}
+.src{background:#fff;border-top:1px solid var(--border);padding:2.4rem 5vw}
+.src ol{margin:.8rem 0 0 1.2rem;display:grid;gap:.7rem;font-size:.84rem;color:#3b434d}
+.src li::marker{font-family:'Space Mono',monospace;font-size:.72rem;color:var(--gold)}
+.src li a{color:var(--sage);font-weight:500;text-decoration:underline;text-decoration-color:var(--gold-lt);text-underline-offset:3px}
+.src li a:hover{text-decoration-color:var(--gold)}
+.src li small{display:block;color:var(--muted);font-size:.76rem}
+.disc{background:var(--sage);color:#fff;border-left:5px solid var(--gold);padding:1.2rem 1.4rem;margin-top:1.4rem;font-size:.86rem}
+.disc .eyebrow{color:var(--gold-lt);margin-bottom:.4rem}.disc p+p{margin-top:.5rem;color:rgba(255,255,255,.72);font-size:.8rem}
+@media print{body *{display:none!important}body::before{content:'Printing is disabled for this sample.';display:block;padding:2rem;font:16px sans-serif}}
+footer{background:var(--sage);color:rgba(255,255,255,.45);text-align:center;padding:2rem 5vw;font-size:.8rem}
+footer span{color:var(--gold)}
+</style></head><body>
+<nav><a class="nav-logo" href="../index.html"><span class="nav-mark">TC</span><span>Timothy Castillon</span></a>
+<ul class="nav-links"><li><a href="gcf-sample-work.html#interactive">Data &amp; Policy Analytics</a></li><li><a href="gcf-sample-work.html#operations">iTAP &amp; OPC Operations</a></li></ul>
+<a class="nav-cta" href="gcf-sample-work.html">← Sample Work</a></nav>
+<header class="hero"><p class="hero-eyebrow">Output 02 · Policy &amp; Technical Support</p><h1 class="hero-name">OPC Policy Brief &amp; Board <em>Decision Note</em></h1><p class="hero-lead">Executive briefing and comparative policy matrix supporting investment policy revisions for the Operations and Portfolio Committee.</p>
+<div class="notice" role="note"><strong>Sample for a job application.</strong> Prepared for the Operations Consultant role (Office of the Chief Investment Officer / iTAP Secretariat). Independent mock work using synthetic data, not official GCF material.</div></header>
+<section><div class="wrap"><p class="eyebrow">Output 02 · Policy &amp; technical support</p><h2 class="t">Streamlining Simplified Approval Process (SAP) Review Timelines</h2>
+<p class="sub">A synthetic OPC policy brief with a Board decision note. Figures are illustrative.</p>
+<div class="callout"><p class="eyebrow">01 · Executive summary for OPC members</p><p>The Secretariat proposes cutting the SAP review from 85 to 60 working days (-29%) by standardizing screening, limiting clarification to two consolidated rounds and fixing a single editorial pass before Board documents are posted. Assessment quality criteria are unchanged.</p></div>
+<div class="kpis"><div class="kpi"><b>85 → 60</b><span>working days, end to end</span></div><div class="kpi"><b>-29%</b><span>review time</span></div><div class="kpi"><b>2</b><span>maximum AE clarification rounds</span></div><div class="kpi"><b>0</b><span>changes to the six investment criteria</span></div></div>
+<p class="eyebrow" style="margin-bottom:.5rem">02 · Before vs. proposed policy</p>
+<div class="tw"><table style="min-width:620px"><tr><th>Review stage</th><th>Current (days)</th><th>Proposed (days)</th><th>Mechanism</th></tr><tr><td><b>Completeness &amp; screening</b></td><td>15</td><td>10</td><td>Standard checklist and one consolidated deficiency notice</td></tr><tr><td><b>iTAP technical assessment</b></td><td>30</td><td>25</td><td>Reviewer assignment completed at intake</td></tr><tr><td><b>AE clarification rounds</b></td><td>25</td><td>15</td><td>Maximum two rounds, queries consolidated by the Secretariat</td></tr><tr><td><b>Board document finalization</b></td><td>15</td><td>10</td><td>Editorial template and a single review pass</td></tr><tr><td><b>Total</b></td><td><b>85</b></td><td><b>60</b></td><td>Saves 25 working days</td></tr></table></div>
+<p class="eyebrow" style="margin:1.6rem 0 .5rem">03 · From OCIO technical input to Board approval</p>
+<div class="card"><svg viewBox="0 0 800 190" style="width:100%;height:auto" role="img" aria-label="Decision tree: iTAP assessment and Secretariat analysis feed an OCIO technical input note to OPC review. If OPC recommends, the Board considers and decides. If not, the Secretariat revises and resubmits.">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#002147"/></marker></defs>
+<g font-family="Inter,sans-serif" font-size="12" text-anchor="middle" fill="#0b1420" stroke="#002147" stroke-width="1.5">
+<rect x="10" y="55" width="130" height="56" rx="8" fill="#e9edf3"/><rect x="185" y="55" width="130" height="56" rx="8" fill="#e9edf3"/><rect x="360" y="55" width="120" height="56" rx="8" fill="#e9edf3"/>
+<path d="M590 45L660 83L590 121L520 83z" fill="#f3ead8" stroke="#ab7d2c"/><rect x="680" y="55" width="110" height="56" rx="8" fill="#002147"/><rect x="520" y="145" width="140" height="36" rx="8" fill="#fff"/>
+<g stroke="none"><text x="75" y="80">iTAP assessments</text><text x="75" y="97" font-size="10.5" fill="#656b76">+ Secretariat analysis</text><text x="250" y="80">OCIO technical</text><text x="250" y="97">input note</text><text x="420" y="80">OPC review</text><text x="420" y="97" font-size="10.5" fill="#656b76">technical guidance</text><text x="590" y="87">Recommend?</text><text x="735" y="80" fill="#fff">Board consideration</text><text x="735" y="97" fill="#e2c68c">and decision</text><text x="590" y="168">Secretariat revises</text><text x="660" y="75" font-size="11" fill="#2f6f5a">Yes</text><text x="545" y="130" font-size="11" fill="#a8402f">No</text></g></g>
+<g stroke="#002147" stroke-width="1.5" fill="none" marker-end="url(#a)"><path d="M140 83H183"/><path d="M315 83H358"/><path d="M480 83H518"/><path d="M660 83H678"/><path d="M570 122V143"/><path d="M520 163H420V115" stroke-dasharray="4 3"/></g></svg>
+<p class="note">Dashed line: if the OPC does not recommend, the Secretariat revises and resubmits to the next OPC meeting.</p></div>
+<div class="callout" style="margin-top:1.2rem"><p class="eyebrow">04 · Decision requested</p><p>The OPC is invited to (a) take note of the proposed SAP review timelines, (b) recommend the revisions to the Board for approval, and (c) request a progress report after two Board cycles.</p></div></div></section>
+<section class="src" id="sources"><div class="wrap"><p class="eyebrow">Sources &amp; references</p><h2 class="t" style="font-size:1.5rem">Public sources behind this sample</h2>
+<p class="sub" style="margin-bottom:0">Structure, terminology and process steps follow the public GCF documents below (accessed 7 December 2026). The proposals, scores, queries, timelines and figures in this sample are invented and are not drawn from them.</p>
+<ol><li><a href="https://www.greenclimate.fund/access-funding/simplified-approval-process/resources" target="_blank" rel="noopener noreferrer">Simplified Approval Process: Resources</a><small>Green Climate Fund · Access funding. Used for: SAP templates, annexes and guidance for AEs.</small></li><li><a href="https://www.greenclimate.fund/document/updated-simplified-approval-process-and-activity-cycle" target="_blank" rel="noopener noreferrer">Updated simplified approval process and activity cycle</a><small>Green Climate Fund · Decision B.32/05. Used for: Current SAP policy, including size and risk categories.</small></li><li><a href="https://www.greenclimate.fund/sites/default/files/document/gcf-b30-06.pdf" target="_blank" rel="noopener noreferrer">GCF/B.30/06: Update of the simplified approval process</a><small>Green Climate Fund · 13 September 2021. Used for: Secretariat analysis of SAP, including where the process had not been simplified or accelerated.</small></li><li><a href="https://ieu.greenclimate.fund/sites/default/files/evaluation/sap-executive-summary.pdf" target="_blank" rel="noopener noreferrer">Independent Assessment of the GCF's Simplified Approval Process Pilot Scheme: Executive summary</a><small>GCF Independent Evaluation Unit · Evaluation Report No. 7, June 2020. Used for: Independent evidence base on SAP performance.</small></li><li><a href="https://greenclimate.fund/access-funding/project-approval-process" target="_blank" rel="noopener noreferrer">Project approval process</a><small>Green Climate Fund · Access funding. Used for: Overview of the standard and simplified routes; GCF's own note that review time is a recognised area for improvement.</small></li><li><a href="https://www.greenclimate.fund/sites/default/files/documents/2026-05/terms-reference-operations-and-portfolio-committee.pdf" target="_blank" rel="noopener noreferrer">Terms of reference of the Operations and Portfolio Committee</a><small>Green Climate Fund · Decision B.44/16, 28 March 2026. Used for: OPC mandate, including oversight of the Secretariat's investment policies.</small></li><li><a href="https://www.greenclimate.fund/about/governance/operations-and-portfolio-committee" target="_blank" rel="noopener noreferrer">Operations and Portfolio Committee</a><small>Green Climate Fund · Governance. Used for: The Committee's role in strategic recommendations on accreditation and investment frameworks.</small></li><li><a href="https://www.greenclimate.fund/sites/default/files/document/gcf-b36-19.pdf" target="_blank" rel="noopener noreferrer">GCF/B.36/19: Appointment of members of the independent Technical Advisory Panel, Annex II (Terms of reference)</a><small>Green Climate Fund · 9 July 2023. Used for: iTAP role, mandate and outputs as set in its terms of reference.</small></li></ol>
+<div class="disc" role="note"><p class="eyebrow">Disclaimer</p><p>Prepared for the Operations Consultant role (Office of the Chief Investment Officer / iTAP Secretariat). Independent mock work using synthetic data, not official GCF material.</p><p>The Green Climate Fund has not reviewed, endorsed or contributed to this sample. Source links are provided for context only. Names of entities, proposals and numbers are fictional; any resemblance to real funding proposals is coincidental.</p></div></div></section>
+<footer><p>© 2026 <span>Timothy Earl Mateo Castillon</span>. Synthetic data for illustration only.</p></footer>
+<script>(function(){var m='This sample is protected: copying and saving are disabled.';
+function toast(){var t=document.getElementById('gtoast');if(!t){t=document.createElement('div');t.id='gtoast';t.setAttribute('role','status');t.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:99999;background:#002147;color:#fff;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:10px 16px;border-radius:8px;border-bottom:3px solid #ab7d2c;transition:opacity .3s';document.body.appendChild(t)}t.textContent=m;t.style.opacity='1';clearTimeout(t._h);t._h=setTimeout(function(){t.style.opacity='0'},2200)}
+var ok=function(e){return e.target&&e.target.closest&&e.target.closest('input,select,textarea')};
+['copy','cut'].forEach(function(n){document.addEventListener(n,function(e){e.preventDefault();if(e.clipboardData)e.clipboardData.setData('text/plain',m);toast()})});
+['contextmenu','dragstart','selectstart'].forEach(function(n){document.addEventListener(n,function(e){if(ok(e))return;e.preventDefault();if(n=='contextmenu')toast()})});
+document.addEventListener('keydown',function(e){var k=(e.key||'').toLowerCase(),c=e.ctrlKey||e.metaKey;
+if(ok(e)&&!(c&&(k=='s'||k=='p'||k=='u')))return;
+if(e.key=='F12'||(c&&e.shiftKey&&'ijc'.indexOf(k)>-1)||(e.metaKey&&e.altKey&&'ijcu'.indexOf(k)>-1)||(c&&'cxasup'.indexOf(k)>-1&&k.length==1)){e.preventDefault();toast()}});
+document.addEventListener('keyup',function(e){if(e.key=='PrintScreen'){try{navigator.clipboard.writeText(m)}catch(x){}toast()}});
+window.addEventListener('beforeprint',toast)})();</script><script></script></body></html>

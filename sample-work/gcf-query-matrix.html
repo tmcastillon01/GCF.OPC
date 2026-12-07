@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<meta name="robots" content="noindex, nofollow"/>
+<title>Query Matrix – Timothy Castillon | GCF Operations Consultant Application</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+<style>
+:root{--ink:#0b1420;--fog:#f4f2ee;--white:#fff;--sage:#002147;--sage-lt:#e9edf3;--gold:#ab7d2c;--gold-lt:#e2c68c;--muted:#656b76;--border:#e1ddd4;--green:#2f6f5a;--red:#a8402f;--radius:8px;--nav-h:64px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px;-webkit-text-size-adjust:100%}
+body{background:var(--fog);color:var(--ink);font-family:'Inter',sans-serif;line-height:1.65;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 5vw;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-logo{display:inline-flex;align-items:center;gap:.75rem;font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sage);white-space:nowrap}
+.nav-mark{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;background:var(--sage);color:#fff;border-radius:9px;box-shadow:0 3px 0 var(--gold);font-family:'DM Serif Display',serif;font-size:1.15rem;margin-bottom:3px}
+.nav-links{display:flex;gap:clamp(.9rem,1.4vw,1.7rem);list-style:none;margin:0 auto;padding:0 1.5rem}
+.nav-links a{font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.nav-links a:hover{color:var(--sage)}
+.nav-cta{white-space:nowrap;font-size:.76rem;letter-spacing:.05em;text-transform:uppercase;padding:.45rem 1.1rem;border:1px solid var(--sage);border-radius:var(--radius);color:var(--sage)}
+.nav-cta:hover{background:var(--sage);color:#fff}
+@media(max-width:760px){.nav-links{display:none}.nav-logo span:last-child{display:none}}
+.hero{padding:calc(var(--nav-h) + 2.2rem) 5vw 2rem;background:var(--sage);color:#fff}
+.hero-eyebrow,.eyebrow{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.hero-eyebrow{margin-bottom:.8rem}
+.hero-name{font-family:'DM Serif Display',serif;font-size:clamp(1.8rem,4vw,3rem);line-height:1.12;margin-bottom:.7rem;font-weight:400}
+.hero-name em{font-style:italic;color:var(--gold)}
+.hero-lead{color:rgba(255,255,255,.78);max-width:64ch;font-size:.98rem;line-height:1.65}
+.notice{margin-top:1.1rem;border-left:3px solid var(--gold);padding:.1rem 0 .1rem .9rem;font-size:.82rem;color:rgba(255,255,255,.88);max-width:78ch}
+.notice strong{color:var(--gold-lt);font-weight:600}
+section{padding:2.8rem 5vw}
+.wrap{max-width:1200px;margin:0 auto}
+.alt{background:var(--sage-lt)}
+.eyebrow{color:var(--sage);margin-bottom:.5rem}
+h2.t{font-family:'DM Serif Display',serif;font-weight:400;font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:.6rem}
+.sub{color:var(--muted);max-width:66ch;margin-bottom:1.4rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1rem}
+.card{background:#fff;border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:var(--radius);padding:1.2rem 1.3rem;min-width:0}
+.card.has-media{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.media{aspect-ratio:16/6.5;background:linear-gradient(135deg,var(--sage),#0b3a6b);display:flex;align-items:center;justify-content:center;text-align:center;padding:1rem;font-family:'DM Serif Display',serif;font-size:1.1rem;color:var(--gold-lt)}
+.body{padding:.9rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{font-family:'Space Mono',monospace;font-size:.62rem;text-transform:uppercase;color:var(--gold);letter-spacing:.08em}
+.title{font-family:'DM Serif Display',serif;font-size:1.12rem;font-weight:400;line-height:1.25}
+.desc{font-size:.83rem;color:var(--muted);line-height:1.5;flex:1}
+.shows{font-size:.76rem;color:var(--sage);background:var(--sage-lt);padding:.4rem .6rem;border-radius:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:.5rem .9rem;background:var(--sage);color:#fff;border-radius:var(--radius);font-size:.82rem;font-weight:500}
+.btn:hover{background:var(--gold)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin-bottom:1.2rem}
+.kpi{background:#fff;border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:var(--radius);padding:.9rem 1rem}
+.kpi b{display:block;font-family:'DM Serif Display',serif;font-weight:400;font-size:2rem;line-height:1.1;color:var(--sage)}
+.kpi span{font-size:.74rem;color:var(--muted);line-height:1.3;display:block;margin-top:.2rem}
+.ctls{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem;align-items:center}
+select,.chip{font:inherit;font-size:.8rem;padding:.45rem .7rem;border:1px solid var(--border);border-radius:var(--radius);background:#fff;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--sage);color:#fff;border-color:var(--sage)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.2rem}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.br{display:grid;grid-template-columns:minmax(110px,175px) 1fr 42px;gap:.6rem;align-items:center;font-size:.8rem;padding:.2rem .3rem;border-radius:6px;width:100%;background:none;border:0;text-align:left;font-family:inherit;color:inherit;cursor:pointer}
+.br:hover,.br.on{background:var(--sage-lt)}
+.tr{background:var(--sage-lt);height:12px;border-radius:6px;overflow:hidden;display:flex}
+.br:hover .tr,.br.on .tr{background:#fff}
+.fl{height:100%;background:var(--sage);transition:width .4s}
+.card h3{font-family:'DM Serif Display',serif;font-weight:400;font-size:1.15rem;margin-bottom:.6rem}
+.note{font-size:.74rem;color:var(--muted);margin-top:.6rem}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius)}
+table{border-collapse:collapse;width:100%;font-size:.8rem;min-width:760px}
+th{font-family:'Space Mono',monospace;font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;text-align:left;background:var(--sage);color:#fff;padding:.6rem .7rem;font-weight:400}
+td{padding:.6rem .7rem;border-top:1px solid var(--border);vertical-align:top}
+td small{display:block;color:var(--muted);font-size:.74rem}
+.bd{display:inline-block;padding:.12rem .5rem;border-radius:20px;font-size:.7rem;white-space:nowrap}
+.bd.e{background:#e3f0ea;color:var(--green)}.bd.c{background:#f3ead8;color:#8a5f14}.bd.n{background:#f6e2dd;color:var(--red)}
+.hist{display:flex;gap:.5rem;align-items:flex-end;height:90px;margin-top:.5rem}
+.hist div{flex:1;text-align:center;font-size:.7rem;color:var(--muted)}
+.hist i{display:block;background:var(--gold);border-radius:4px 4px 0 0;min-height:2px;margin-bottom:.2rem}
+.callout{background:var(--sage);color:#fff;border-left:5px solid var(--gold);border-radius:var(--radius);padding:1.2rem 1.4rem;margin-bottom:1.2rem}
+.callout .eyebrow{color:var(--gold-lt)}
+.callout p{font-size:.92rem;color:rgba(255,255,255,.9)}
+.one{background:#fff;border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:var(--radius);padding:1rem 1.2rem;margin-bottom:1rem}
+.big{font-family:'DM Serif Display',serif;font-size:2.6rem;line-height:1.1;color:var(--sage);margin:.3rem 0}
+.sb{display:flex;height:12px;border-radius:6px;overflow:hidden;margin:.7rem 0 .4rem;gap:2px}.sb i{display:block;height:100%}
+.lg{font-size:.76rem;color:var(--muted)}.lg b{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:.3rem}
+.qk{font-family:'Space Mono',monospace;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.qt{font-weight:600;color:var(--sage);font-size:1.05rem}
+.ros{width:100%;height:auto;display:block}.ros g.d{transition:transform .8s ease,opacity .3s;cursor:pointer}
+.ros text{font-family:'Space Mono',monospace;fill:#656b76;font-size:11px;text-anchor:middle;transition:opacity .4s}
+.stp{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+html,body{-webkit-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,select,textarea{-webkit-user-select:text;user-select:text}
+img,svg{-webkit-user-drag:none}
+.src{background:#fff;border-top:1px solid var(--border);padding:2.4rem 5vw}
+.src ol{margin:.8rem 0 0 1.2rem;display:grid;gap:.7rem;font-size:.84rem;color:#3b434d}
+.src li::marker{font-family:'Space Mono',monospace;font-size:.72rem;color:var(--gold)}
+.src li a{color:var(--sage);font-weight:500;text-decoration:underline;text-decoration-color:var(--gold-lt);text-underline-offset:3px}
+.src li a:hover{text-decoration-color:var(--gold)}
+.src li small{display:block;color:var(--muted);font-size:.76rem}
+.disc{background:var(--sage);color:#fff;border-left:5px solid var(--gold);padding:1.2rem 1.4rem;margin-top:1.4rem;font-size:.86rem}
+.disc .eyebrow{color:var(--gold-lt);margin-bottom:.4rem}.disc p+p{margin-top:.5rem;color:rgba(255,255,255,.72);font-size:.8rem}
+@media print{body *{display:none!important}body::before{content:'Printing is disabled for this sample.';display:block;padding:2rem;font:16px sans-serif}}
+footer{background:var(--sage);color:rgba(255,255,255,.45);text-align:center;padding:2rem 5vw;font-size:.8rem}
+footer span{color:var(--gold)}
+</style></head><body>
+<nav><a class="nav-logo" href="../index.html"><span class="nav-mark">TC</span><span>Timothy Castillon</span></a>
+<ul class="nav-links"><li><a href="gcf-sample-work.html#interactive">Data &amp; Policy Analytics</a></li><li><a href="gcf-sample-work.html#operations">iTAP &amp; OPC Operations</a></li></ul>
+<a class="nav-cta" href="gcf-sample-work.html">← Sample Work</a></nav>
+<header class="hero"><p class="hero-eyebrow">Output 03 · Stakeholder &amp; AE Liaison</p><h1 class="hero-name">Accredited Entity &amp; Board <em>Query Matrix</em></h1><p class="hero-lead">A structured review-cycle response log tracking technical clarification requests between iTAP, Accredited Entities and the Secretariat.</p>
+<div class="notice" role="note"><strong>Sample for a job application.</strong> Prepared for the Operations Consultant role (Office of the Chief Investment Officer / iTAP Secretariat). Independent mock work using synthetic data, not official GCF material.</div></header>
+<section><div class="wrap"><p class="eyebrow">Output 03 · Stakeholder &amp; AE liaison</p><h2 class="t">Accredited Entity &amp; Board Query Matrix</h2>
+<p class="sub">A comment-resolution matrix: each query, the AE response and a short editorial synthesis that keeps the technical detail intact. Filter by status or topic.</p>
+<div class="ctls"><span id="sc"></span><select id="tp"></select></div><div class="kpis" id="kp"></div>
+<div class="tw"><table style="min-width:900px"><thead><tr><th>Query ID</th><th>Source</th><th>Technical topic &amp; query</th><th>Accredited Entity response</th><th>OCIO / Secretariat editorial synthesis</th><th>Status</th></tr></thead><tbody id="tb"></tbody></table></div></div></section>
+<section class="src" id="sources"><div class="wrap"><p class="eyebrow">Sources &amp; references</p><h2 class="t" style="font-size:1.5rem">Public sources behind this sample</h2>
+<p class="sub" style="margin-bottom:0">Structure, terminology and process steps follow the public GCF documents below (accessed 7 December 2026). The proposals, scores, queries, timelines and figures in this sample are invented and are not drawn from them.</p>
+<ol><li><a href="https://www.greenclimate.fund/access-funding/psaa/process/4-itap-assessment-board-decision" target="_blank" rel="noopener noreferrer">Project-specific Assessment Approach: 4. iTAP assessment and Board decision</a><small>Green Climate Fund · Process guide. Used for: iTAP assessment, conditions and AE responses are included in the funding proposal package presented to the Board.</small></li><li><a href="https://www.greenclimate.fund/sites/default/files/event/meet-itap-webinar-theory-change-1-oct-2021-fv.pdf" target="_blank" rel="noopener noreferrer">Meet iTAP webinar: Theory of Change for funding proposals</a><small>Green Climate Fund · 1 October 2021. Used for: Agenda of a past Meet iTAP session; iTAP's questionnaire to the AE and its meeting with the AE and Secretariat.</small></li><li><a href="https://www.greenclimate.fund/about/governance/independent-technical-advisory-panel" target="_blank" rel="noopener noreferrer">Independent Technical Advisory Panel</a><small>Green Climate Fund · Governance. Used for: Describes the iTAP mandate and what it receives for its assessment.</small></li><li><a href="https://www.greenclimate.fund/access-funding/project-approval-process/investment-framework" target="_blank" rel="noopener noreferrer">Investment framework</a><small>Green Climate Fund · Project approval process. Used for: Names and defines the six investment criteria and their indicators.</small></li><li><a href="https://www.greenclimate.fund/about/policies/investment" target="_blank" rel="noopener noreferrer">Policies and strategies: Investment</a><small>Green Climate Fund · Board policy register. Used for: Lists the investment framework decisions, the co-financing policy and the low/medium/high performance scale (decision B.08/10).</small></li><li><a href="https://www.greenclimate.fund/sites/default/files/documents/2026-05/terms-reference-operations-and-portfolio-committee.pdf" target="_blank" rel="noopener noreferrer">Terms of reference of the Operations and Portfolio Committee</a><small>Green Climate Fund · Decision B.44/16, 28 March 2026. Used for: OPC mandate, including oversight of the Secretariat's investment policies.</small></li></ol>
+<div class="disc" role="note"><p class="eyebrow">Disclaimer</p><p>Prepared for the Operations Consultant role (Office of the Chief Investment Officer / iTAP Secretariat). Independent mock work using synthetic data, not official GCF material.</p><p>The Green Climate Fund has not reviewed, endorsed or contributed to this sample. Source links are provided for context only. Names of entities, proposals and numbers are fictional; any resemblance to real funding proposals is coincidental.</p></div></div></section>
+<footer><p>© 2026 <span>Timothy Earl Mateo Castillon</span>. Synthetic data for illustration only.</p></footer>
+<script>(function(){var m='This sample is protected: copying and saving are disabled.';
+function toast(){var t=document.getElementById('gtoast');if(!t){t=document.createElement('div');t.id='gtoast';t.setAttribute('role','status');t.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:99999;background:#002147;color:#fff;font:500 13px/1.4 Inter,system-ui,sans-serif;padding:10px 16px;border-radius:8px;border-bottom:3px solid #ab7d2c;transition:opacity .3s';document.body.appendChild(t)}t.textContent=m;t.style.opacity='1';clearTimeout(t._h);t._h=setTimeout(function(){t.style.opacity='0'},2200)}
+var ok=function(e){return e.target&&e.target.closest&&e.target.closest('input,select,textarea')};
+['copy','cut'].forEach(function(n){document.addEventListener(n,function(e){e.preventDefault();if(e.clipboardData)e.clipboardData.setData('text/plain',m);toast()})});
+['contextmenu','dragstart','selectstart'].forEach(function(n){document.addEventListener(n,function(e){if(ok(e))return;e.preventDefault();if(n=='contextmenu')toast()})});
+document.addEventListener('keydown',function(e){var k=(e.key||'').toLowerCase(),c=e.ctrlKey||e.metaKey;
+if(ok(e)&&!(c&&(k=='s'||k=='p'||k=='u')))return;
+if(e.key=='F12'||(c&&e.shiftKey&&'ijc'.indexOf(k)>-1)||(e.metaKey&&e.altKey&&'ijcu'.indexOf(k)>-1)||(c&&'cxasup'.indexOf(k)>-1&&k.length==1)){e.preventDefault();toast()}});
+document.addEventListener('keyup',function(e){if(e.key=='PrintScreen'){try{navigator.clipboard.writeText(m)}catch(x){}toast()}});
+window.addEventListener('beforeprint',toast)})();</script><script>
+const Q=[
+['Q-01','Board Member','Co-financing ratio','FP242','What share of the USD 150m is public vs. private?','USD 90m private (60%), USD 30m public; term sheets from two investors attached.','Private co-financing is 60% and evidenced by two term sheets. Public share is unconfirmed beyond the AE’s statement.','Resolved'],
+['Q-02','iTAP Reviewer','ESS safeguards','FP251','How will indigenous consent be documented?','AE will apply FPIC and share the consent protocol before first disbursement.','Consent protocol is promised, not yet provided. Proposed as a condition precedent to first disbursement.','Pending Board Session'],
+['Q-03','OPC','Climate rationale','FP241','Is the adaptation baseline tied to a national plan?','Baseline cites the national adaptation plan, chapter 4, and a 2024 vulnerability survey.','Baseline aligns with the national plan. Survey dated 2024 and is still current.','Resolved'],
+['Q-04','iTAP Reviewer','Concessionality','FP247','Why is a concessional rate needed for a bankable credit line?','AE states local lenders price above market; no comparator data provided.','Justification rests on assertion only. No comparator evidence supplied.','Pending Board Session'],
+['Q-05','Board Member','Country ownership','FP244','Is the national designated authority’s no-objection letter on file?','Letter dated 12 March attached; endorses the full project scope.','Letter confirmed and covers full scope.','Resolved'],
+['Q-06','iTAP Reviewer','M&E baseline','FP246','Are baseline indicators defined for blue carbon stocks?','Baseline survey planned in year one, not before approval.','Baseline is deferred. Suggested condition: baseline report within 12 months of effectiveness.','Pending Board Session'],
+['Q-07','OPC','Co-financing ratio','FP249','Is the 1:3 leverage target supported?','Investor letters of interest from three funds; one is binding.','One binding commitment, two non-binding. Leverage 1:3 is a target, not yet secured.','Pending Board Session'],
+['Q-08','iTAP Reviewer','Climate rationale','FP245','Is emission reduction counted net of the modal shift baseline?','Revised calculation submitted; 14% lower than the original.','Revised figure is 14% lower. Net-of-baseline method now confirmed.','Resolved'],
+['Q-09','Board Member','ESS safeguards','FP250','Resettlement impacts for drainage works?','Resettlement plan covers 120 households; grievance mechanism in place.','Plan covers 120 households with a grievance mechanism. Monitoring responsibility to be stated.','Resolved'],
+['Q-10','OPC','M&E baseline','FP241','How will results be reported to the Secretariat?','Annual reports plus a mid-term review in year three.','Reporting cycle matches the standard annual format. Mid-term review added.','Resolved']
+].map(a=>({id:a[0],src:a[1],tp:a[2],fp:a[3],q:a[4],ae:a[5],syn:a[6],st:a[7]}));
+const $=i=>document.getElementById(i),S=['All','Resolved','Pending Board Session'];let s='All',t='';
+$('sc').innerHTML=S.map(x=>`<button class="chip" data-s="${x}">${x}</button>`).join(' ');
+$('tp').innerHTML='<option value="">All topics</option>'+[...new Set(Q.map(q=>q.tp))].map(x=>`<option>${x}</option>`).join('');
+$('tp').onchange=e=>{t=e.target.value;draw()};
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{s=b.dataset.s;draw()});
+function draw(){
+ document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s==s));
+ const f=Q.filter(q=>(s=='All'||q.st==s)&&(!t||q.tp==t)),r=f.filter(q=>q.st=='Resolved').length;
+ $('kp').innerHTML=[[f.length,'queries in view'],[r,'resolved'],[f.length-r,'pending Board session'],[f.length?Math.round(r/f.length*100)+'%':'–','resolution rate']].map(k=>`<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
+ $('tb').innerHTML=f.map(q=>`<tr><td><b>${q.id}</b><small>${q.fp}</small></td><td>${q.src}</td><td><b>${q.tp}</b><small>${q.q}</small></td><td>${q.ae}</td><td>${q.syn}</td><td><span class="bd ${q.st=='Resolved'?'e':'c'}">${q.st}</span></td></tr>`).join('')||'<tr><td colspan="6">No queries match.</td></tr>';
+}
+draw();
+</script></body></html>
